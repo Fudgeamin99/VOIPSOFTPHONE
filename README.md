@@ -18,8 +18,9 @@ Dialer, Incoming call, Active call, Recents, Contacts and Account & settings.
 
 1. Create a new GitHub repository and upload the contents of this folder (keep the `.github` folder).
 2. Open the repo's **Actions** tab. The **Build APK** workflow runs automatically on every push (or press *Run workflow*).
-3. When it finishes (about 5–8 minutes), open the run and download **Softphone-debug-apk**. Unzip it to get `app-debug.apk`.
-4. Copy it to your phone and install it (allow "Install unknown apps" for your browser/file manager).
+3. When it finishes (about 4–5 minutes), the APK is published as a release. The newest build is always at
+   `https://github.com/<you>/<repo>/releases/latest/download/Softphone.apk`
+4. Open that link on your phone and install it (allow "Install unknown apps" for your browser).
 
 ## Build on your computer
 
